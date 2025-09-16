@@ -1,0 +1,915 @@
+/* Variáveis CSS inspiradas no Keyrus */
+:root {
+    --keyrus-dark: #1a1a1a; /* Fundo escuro principal */
+    --keyrus-green: #6ab04c; /* Verde vibrante para destaque */
+    --keyrus-light-green: #a4c639; /* Verde mais claro para detalhes */
+    --keyrus-blue: #007bff; /* Azul para links e botões */
+    --keyrus-white: #ffffff;
+    --keyrus-light-grey: #f8f9fa;
+    --keyrus-text-dark: #333333;
+    --keyrus-text-light: #eeeeee;
+    --keyrus-border: #e0e0e0;
+    --keyrus-shadow: rgba(0, 0, 0, 0.1);
+    --keyrus-shadow-dark: rgba(0, 0, 0, 0.25);
+}
+
+/* Reset e Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; /* Fonte inspirada no Keyrus */
+    line-height: 1.6;
+    color: var(--keyrus-text-dark);
+    background-color: var(--keyrus-light-grey);
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 25px;
+}
+
+a {
+    color: var(--keyrus-blue);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--keyrus-green);
+    text-decoration: underline;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--keyrus-text-dark);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Botões */
+.btn-primary {
+    display: inline-block;
+    background: var(--keyrus-green);
+    color: var(--keyrus-white);
+    padding: 12px 30px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 4px 10px var(--keyrus-shadow);
+}
+
+.btn-primary:hover {
+    background-color: var(--keyrus-light-green);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: var(--keyrus-blue);
+    color: var(--keyrus-white);
+    padding: 12px 30px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 4px 10px var(--keyrus-shadow);
+}
+
+.btn-secondary:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Header */
+header {
+    background: var(--keyrus-dark);
+    color: var(--keyrus-white);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px var(--keyrus-shadow-dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    height: 45px;
+    margin-right: 10px;
+}
+
+header h1 {
+    color: var(--keyrus-white);
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+header nav ul {
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 30px;
+}
+
+header nav ul li a {
+    color: var(--keyrus-white);
+    font-weight: 600;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+header nav ul li a:hover {
+    color: var(--keyrus-green);
+    text-decoration: none;
+}
+
+/* Seções Principais */
+main section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+main section:nth-child(even) {
+    background-color: var(--keyrus-white);
+}
+
+main section h2 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    color: var(--keyrus-text-dark);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+main section h2::after {
+    content: ">"; /* Detalhe visual */
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 4px;
+    background-color: var(--keyrus-green);
+    border-radius: 2px;
+    font-size: 2rem;
+    line-height: 0;
+    color: var(--keyrus-green);
+}
+
+main section h3 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: var(--keyrus-text-dark);
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(rgba(26,26,26,0.85), rgba(26,26,26,0.85)), url("https://via.placeholder.com/1920x1080/1a1a1a/6ab04c?text=Campo+Agricola+Moderno") no-repeat center center/cover;
+    color: var(--keyrus-white);
+    padding: 120px 0;
+    display: flex;
+    align-items: center;
+    min-height: 80vh;
+}
+
+#hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    flex-wrap: wrap;
+}
+
+#hero .hero-content {
+    flex: 1;
+    padding-right: 50px;
+    min-width: 300px;
+}
+
+#hero .hero-content h2 {
+    font-size: 4.5rem; /* Título maior e impactante */
+    color: var(--keyrus-white);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+#hero .hero-content h2::after {
+    content: '';
+    background-color: var(--keyrus-green);
+    left: 0;
+    transform: translateX(0);
+    width: 100px;
+}
+
+#hero .hero-content p {
+    font-size: 1.4rem;
+    margin-bottom: 40px;
+    max-width: 600px;
+    color: var(--keyrus-text-light);
+}
+
+#hero .hero-image {
+    flex: 1;
+    text-align: center;
+    min-width: 300px;
+}
+
+#hero .hero-image img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px var(--keyrus-shadow-dark);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Feature Cards */
+#features {
+    background-color: var(--keyrus-light-grey);
+}
+
+#features .feature-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+#features .card {
+    background: var(--keyrus-white);
+    border: 1px solid var(--keyrus-border);
+    border-radius: 12px;
+    padding: 35px;
+    width: 30%;
+    min-width: 300px;
+    box-shadow: 0 8px 20px var(--keyrus-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#features .card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 12px 25px var(--keyrus-shadow-dark);
+}
+
+#features .card img {
+    height: 70px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.1));
+}
+
+#features .card h4 {
+    color: var(--keyrus-green);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+#features .card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* How It Works */
+#how-it-works {
+    background-color: var(--keyrus-white);
+}
+
+#how-it-works .steps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+#how-it-works .step {
+    width: 30%;
+    min-width: 300px;
+    padding: 30px;
+    background: var(--keyrus-light-grey);
+    border: 1px solid var(--keyrus-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px var(--keyrus-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#how-it-works .step:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px var(--keyrus-shadow-dark);
+}
+
+#how-it-works .step img {
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+#how-it-works .step h4 {
+    color: var(--keyrus-blue);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Roadmap */
+#roadmap {
+    background-color: var(--keyrus-dark);
+    color: var(--keyrus-white);
+}
+
+#roadmap h3 {
+    color: var(--keyrus-white);
+}
+
+#roadmap .roadmap-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+#roadmap .roadmap-item {
+    background: rgba(255,255,255,0.1); /* Fundo mais visível */
+    border-radius: 12px;
+    padding: 25px;
+    width: 23%; /* Ajustar para 4 itens por linha */
+    min-width: 220px;
+    text-align: center;
+    box-shadow: 0 4px 15px var(--keyrus-shadow-dark);
+    transition: background-color 0.3s ease;
+}
+
+#roadmap .roadmap-item:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+#roadmap .roadmap-item h4 {
+    color: var(--keyrus-green); /* Cor de destaque */
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+#roadmap .roadmap-item p {
+    font-size: 1.1rem;
+    color: var(--keyrus-text-light);
+}
+
+/* Investors */
+#investors {
+    background-color: var(--keyrus-light-grey);
+    padding: 60px 0;
+}
+
+#investors p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Contact Form Section (Home Page) */
+#contact-form {
+    background: linear-gradient(rgba(26,26,26,0.85), rgba(26,26,26,0.85)), url("https://via.placeholder.com/1920x600/1a1a1a/6ab04c?text=Fundo+Campo+IA") no-repeat center center/cover;
+    color: var(--keyrus-white);
+    padding: 80px 0;
+}
+
+#contact-form h3 {
+    color: var(--keyrus-white);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+#contact-form p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: var(--keyrus-text-light);
+}
+
+#contact-form form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+#contact-form input[type="email"] {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    min-width: 250px;
+    box-shadow: inset 0 2px 4px var(--keyrus-shadow);
+}
+
+#contact-form button {
+    padding: 15px 30px;
+    background-color: var(--keyrus-green);
+    color: var(--keyrus-white);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px var(--keyrus-shadow-dark);
+}
+
+#contact-form button:hover {
+    background-color: var(--keyrus-light-green);
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    background: var(--keyrus-dark);
+    color: var(--keyrus-text-light);
+    padding: 30px 0;
+    text-align: center;
+    font-size: 1rem;
+    border-top: 5px solid var(--keyrus-green);
+}
+
+footer .social-links {
+    margin-top: 15px;
+}
+
+footer .social-links a {
+    color: var(--keyrus-text-light);
+    margin: 0 15px;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+footer .social-links a:hover {
+    color: var(--keyrus-green);
+}
+
+/* About Page Specific Styles */
+#about-us {
+    text-align: left;
+    background-color: var(--keyrus-white);
+}
+
+#about-us h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#about-us h3 {
+    margin-top: 40px;
+    color: var(--keyrus-text-dark);
+    font-size: 2rem;
+}
+
+#about-us ul {
+    list-style: disc;
+    margin-left: 40px;
+    text-align: left;
+    font-size: 1.1rem;
+    color: var(--keyrus-text-dark);
+}
+
+#about-us ul li {
+    margin-bottom: 8px;
+}
+
+#aws-tech {
+    background-color: var(--keyrus-light-grey);
+}
+
+#aws-tech .aws-services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+#aws-tech .service-item {
+    background: var(--keyrus-white);
+    border: 1px solid var(--keyrus-border);
+    border-radius: 12px;
+    padding: 30px;
+    width: 45%;
+    min-width: 320px;
+    text-align: left;
+    box-shadow: 0 8px 20px var(--keyrus-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#aws-tech .service-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px var(--keyrus-shadow-dark);
+}
+
+#aws-tech .service-item h4 {
+    color: var(--keyrus-blue);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+#aws-tech .service-item p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Contact Page Specific Styles */
+#contact-info {
+    text-align: left;
+    background-color: var(--keyrus-white);
+}
+
+#contact-info h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#contact-info .contact-details {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+#contact-form-page {
+    background-color: var(--keyrus-light-grey);
+}
+
+#contact-form-page .contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+    border: 1px solid var(--keyrus-border);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px var(--keyrus-shadow);
+    background-color: var(--keyrus-white);
+    text-align: left;
+}
+
+#contact-form-page .form-group {
+    margin-bottom: 20px;
+}
+
+#contact-form-page .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--keyrus-text-dark);
+    font-size: 1.1rem;
+}
+
+#contact-form-page .form-group input, #contact-form-page .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--keyrus-border);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#contact-form-page .form-group input:focus, #contact-form-page .form-group textarea:focus {
+    border-color: var(--keyrus-green);
+    box-shadow: 0 0 0 3px rgba(106, 176, 76, 0.2);
+    outline: none;
+}
+
+#contact-form-page .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+#contact-form-page button {
+    align-self: center;
+    margin-top: 20px;
+}
+
+#waiting-list {
+    background: linear-gradient(rgba(26,26,26,0.85), rgba(26,26,26,0.85)), url("https://via.placeholder.com/1920x600/1a1a1a/007bff?text=Fundo+Tecnologia+IA") no-repeat center center/cover;
+    color: var(--keyrus-white);
+    padding: 80px 0;
+}
+
+#waiting-list h3 {
+    color: var(--keyrus-white);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+#waiting-list p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: var(--keyrus-text-light);
+}
+
+#waiting-list .waiting-list-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+#waiting-list input[type="email"] {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    min-width: 250px;
+    box-shadow: inset 0 2px 4px var(--keyrus-shadow);
+}
+
+#waiting-list button {
+    padding: 15px 30px;
+    background-color: var(--keyrus-blue);
+    color: var(--keyrus-white);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px var(--keyrus-shadow-dark);
+}
+
+#waiting-list button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Blog Page Specific Styles */
+#blog-posts {
+    text-align: left;
+    background-color: var(--keyrus-light-grey);
+}
+
+#blog-posts h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.post-list {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.blog-post {
+    background: var(--keyrus-white);
+    border: 1px solid var(--keyrus-border);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 20px var(--keyrus-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-post:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px var(--keyrus-shadow-dark);
+}
+
+.blog-post h3 {
+    color: var(--keyrus-green);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.blog-post .post-meta {
+    font-size: 0.95rem;
+    color: #757575;
+    margin-bottom: 15px;
+}
+
+.blog-post p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.blog-post .read-more {
+    color: var(--keyrus-blue);
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.blog-post .read-more:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    #hero .hero-content h2 {
+        font-size: 3.5rem;
+    }
+
+    #hero .hero-content {
+        padding-right: 30px;
+    }
+
+    #features .card,
+    #how-it-works .step,
+    #aws-tech .service-item {
+        width: 48%;
+    }
+
+    #roadmap .roadmap-item {
+        width: 48%;
+    }
+
+    .post-list {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    header nav ul {
+        margin-top: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav ul li {
+        margin: 0 15px 10px 15px;
+    }
+
+    #hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #hero .hero-content {
+        padding-right: 0;
+        margin-bottom: 50px;
+    }
+
+    #hero .hero-content h2 {
+        font-size: 3rem;
+    }
+
+    #hero .hero-content h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    #hero .hero-image img {
+        max-width: 80%;
+    }
+
+    main section h2 {
+        font-size: 2.5rem;
+    }
+
+    main section h3 {
+        font-size: 1.8rem;
+    }
+
+    #features .card,
+    #how-it-works .step,
+    #aws-tech .service-item,
+    #roadmap .roadmap-item {
+        width: 90%;
+        min-width: unset;
+    }
+
+    #contact-form form,
+    #waiting-list .waiting-list-form {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #contact-form input[type="email"],
+    #waiting-list input[type="email"] {
+        min-width: unset;
+    }
+
+    #contact-form button,
+    #waiting-list button {
+        width: 100%;
+    }
+
+    .post-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    header .logo img {
+        height: 40px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    #hero .hero-content h2 {
+        font-size: 2.5rem;
+    }
+
+    #hero .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    main section h2 {
+        font-size: 2rem;
+    }
+
+    main section h3 {
+        font-size: 1.5rem;
+    }
+
+    #features .card h4 {
+        font-size: 1.4rem;
+    }
+
+    #how-it-works .step h4 {
+        font-size: 1.6rem;
+    }
+
+    #roadmap .roadmap-item h4 {
+        font-size: 1.8rem;
+    }
+
+    #contact-form h3,
+    #waiting-list h3 {
+        font-size: 2rem;
+    }
+
+    footer .social-links a {
+        font-size: 1rem;
+    }
+}
+
+/* =========================
+   Ajustes solicitados
+   ========================= */
+
+/* Hover do botão Quero Testar! */
+.btn-primary:hover {
+    background-color: var(--keyrus-light-green);
+    color: var(--keyrus-white); /* mantém texto branco */
+    transform: translateY(-2px);
+}
+
+/* Título Nosso Roadmap branco */
+#roadmap h2 {
+    color: var(--keyrus-white);
+}
+
+/* Hover do botão Saiba Mais */
+.btn-secondary:hover {
+    background-color: #0056b3;
+    color: var(--keyrus-white); /* mantém texto branco */
+    transform: translateY(-2px);
+}
